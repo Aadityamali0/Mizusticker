@@ -1,0 +1,84 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ===== SIDEBAR ===== */
+aside {
+    background-color: #1e1e1e;
+    min-height: 100vh;
+}
+
+.menu-list a {
+    color: #fff;
+}
+
+.menu-list a:hover {
+    background-color: #3273dc;
+    color: #fff;
+}
+
+.menu-list li {
+    margin-bottom: 10px;
+}
+
+/* ===== MAIN CONTENT ===== */
+.admin-container {
+    padding: 20px;
+}
+
+/* REPLACEMENT FOR .section */
+.admin-section {
+    margin-bottom: 20px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.card {
+    border-radius: 6px;
+}
+
+.card-header {
+    background-color: #f5f5f5;
+}
+
+.card-header-title {
+    font-weight: bold;
+}
+
+/* ===== BUTTONS ===== */
+.nav-btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.button.is-danger {
+    margin-left: auto;
+}
+
+/* ===== TABLES ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #f0f0f0;
+}
